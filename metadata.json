@@ -1,0 +1,7 @@
+{
+  "name": "Word Slayer: Junior VOCA Quest",
+  "description": "An epic gamified English vocabulary learning app for middle schoolers. Conquer 60 days of vocabulary across 6 mystical zones, evolve your legendary hero, and defeat grammar bosses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
